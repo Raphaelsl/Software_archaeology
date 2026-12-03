@@ -18,10 +18,10 @@
 ### Acontecimento 3: Modernização Arquitetural da Camada de Criptografia (Issue #161 / PR #207 — Release 2.1.0)
 * **Descrição:** Mudança técnica e arquitetural voltada à redução de dívida técnica e segurança. Com a depreciação da biblioteca antiga de criptografia, o mantenedor planejou e executou a migração completa da camada JWE para a biblioteca moderna `jose` (v6), simplificando o código (75 linhas adicionadas contra 159 removidas) sem quebrar a compatibilidade dos dados já criptografados dos usuários.
 * **Evidência 1 — Motivação e Planejamento (Issue #161):** Aberta em 01/04/2024 para remover a dependência depreciada e adotar `panva/jose`, destacando explicitamente a criação prévia de testes automatizados (`encryption.test.js`) como rede de segurança para viabilizar a migração:
-  ![Motivação da migração na Issue #161]![alt text](<Captura de tela 2026-12-02 165047.png>)
+  ![Motivação da migração na Issue #161]!(<Captura de tela 2026-12-02 165047.png>)
 
 * **Evidência 2 — Execução no Código (PR #207 / Commit `5d8652e5`):** Concluída em 30/10/2025 e lançada na versão `2.1.0`, removendo `"jose-jwe-jws": "0.1.6"`, atualizando `"jose": "^6.1.0"` no `package.json` e refatorando `src/app/encryption.js`, `src/app/encryption.test.js` e `docs/encryption.md`:
-  ![Execução da migração no PR #207](./img/pr-207-execucao.png)![alt text](<Captura de tela 2026-12-02 165130.png>)
+  ![Execução da migração no PR #207](./img/pr-207-execucao.png)!(<Captura de tela 2026-12-02 165130.png>)
 
 ---
 
