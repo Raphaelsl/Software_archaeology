@@ -13,7 +13,21 @@
 ### Diagrama de Sequência
 <img width="1600" height="637" alt="image" src="https://github.com/user-attachments/assets/9cb94a9f-c34d-49c9-af23-e4e8099411e7" />
 
+### Correspondências
 
+* A classe **Transaction** (e o tratamento de transações, filtros e recorrências) corresponde ao arquivo *src/app/utils/transaction.js* (com funções como *filteringCategoryFunction*, *filteringDateFunction*, *filteringPendingsFunction* e *generateRecurrences*), ao worker *src/app/workers/Transactions.worker.js* e ao reducer *src/app/reducers/transactions.reducer.js*.
+  
+* A classe **Category** (e a classificação/filtragem de transações por categoria) corresponde ao worker *src/app/workers/Categories.worker.js*, ao reducer *src/app/reducers/categories.reducer.js* e à função *filteringCategoryFunction* em *src/app/utils/transaction.js*.
+
+* A classe **CurrencyConfig** (e a formatação de valores monetários com moeda/símbolo e configuração de moedas) corresponde ao arquivo *src/app/utils/currency.js* (com a função *amountWithCurrencyToString*) e ao reducer *src/app/reducers/currencies.reducer.js*.
+
+* O pacote **Estado e Domínio** (Redux) e a linha de vida **Estado** (Redux) correspondem aos arquivos de reducers em *src/app/reducers/* (como *state.reducer.js*, *app.reducer.js*, *transactions.reducer.js*, *categories.reducer.js*, *currencies.reducer.js* e *sync.reducer.js*) e ao ponto de entrada *src/app/app.js*.
+
+* O pacote **Interface e Navegação** (React / Material-UI) e a linha de vida **Interface** (React / MUI) correspondem às pastas *src/app/components/*, *src/app/themes/*, *src/www/ (html/, images/, styles/)* e ao utilitário de modo *standalone/PWA* em *src/app/utils/isStandAlone.js*.
+
+* O componente **seven23_server** e o **fluxo de sincronização/comunicação** correspondem ao arquivo *src/app/utils/url.js*, aos reducers *src/app/reducers/server.reducer.js* e *src/app/reducers/sync.reducer.js*, aos workers em *src/app/workers/* (como *Changes.worker.js* e *Transactions.worker.js*) e ao repositório *backend seven23_server*.
+
+* O elemento **CryptoVault / atividade "Cifrar payload no cliente (E2EE)"** representa a responsabilidade de criptografia no cliente antes da sincronização (referenciada nos testes de criptografia em *src/app/utils/isStandAlone.test.js*, a ser apontada no arquivo específico de criptografia do projeto após a conferência na base de código).
 
 
 
