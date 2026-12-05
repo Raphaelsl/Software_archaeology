@@ -45,4 +45,3 @@ https://github.com/user-attachments/assets/c7e089be-c08a-4a0b-a8fa-a01293443660
 ## 6.4. Revisão Realizada pela Dupla (Code Review)
 
 A revisão de código foi realizada pela integrante **Ana Beatriz da Silva** diretamente no [Pull Request #1](https://github.com/Raphaelsl/seven23/pull/1), verificando a clareza dos avisos na interface, o isolamento da mudança e a cobertura dos testes unitários.
-[OPCIONAL: COLE AQUI O PRINT DA REVISÃO DA ANA BEATRIZ NO PR]
