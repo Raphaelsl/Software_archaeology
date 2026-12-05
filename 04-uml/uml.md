@@ -29,7 +29,7 @@
 
 * O componente **seven23_server** e o **fluxo de sincronização/comunicação** correspondem ao arquivo *src/app/utils/url.js*, aos reducers *src/app/reducers/server.reducer.js* e *src/app/reducers/sync.reducer.js*, aos workers em *src/app/workers/* (como *Changes.worker.js* e *Transactions.worker.js*) e ao repositório *backend seven23_server*.
 
-* O elemento **CryptoVault / atividade "Cifrar payload no cliente (E2EE)"** representa a responsabilidade de criptografia no cliente antes da sincronização (referenciada nos testes de criptografia em *src/app/utils/isStandAlone.test.js*, a ser apontada no arquivo específico de criptografia do projeto após a conferência na base de código).
+* O elemento **CryptoVault / atividade "Cifrar payload no cliente (E2EE)"** representa a responsabilidade de criptografia no cliente antes da sincronização (implementada em src/app/encryption.js e testada em src/app/encryption.test.js).
 
 
 
