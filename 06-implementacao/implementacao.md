@@ -30,7 +30,8 @@ Foram criados/modificados 3 arquivos de forma isolada na camada do conversor:
 
 ### Execução dos Testes Automatizados (Jest)
 Suíte `convertor.test.js` aprovada com **100% de cobertura de linhas e funções**:
-![alt text](<Captura de tela 2026-12-05 171028.png>)
+<img width="699" height="293" alt="Captura de tela 2026-12-05 171028" src="https://github.com/user-attachments/assets/989375b0-fcd2-44e2-8f91-e6be092b6843" />
+
 
 ### Interface da Evolução Implementada
 Tela `/convertor` exibindo as mensagens de orientação e o simulador rápido em funcionamento:
