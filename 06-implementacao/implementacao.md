@@ -34,7 +34,11 @@ Suíte `convertor.test.js` aprovada com **100% de cobertura de linhas e funçõe
 
 ### Interface da Evolução Implementada
 Tela `/convertor` exibindo as mensagens de orientação e o simulador rápido em funcionamento:
-<video controls src="Gravação de Tela 2026-12-05 171531.mp4" title="Title"></video>
+
+
+https://github.com/user-attachments/assets/47a8647d-33e4-471c-81e5-786d183791ca
+
+
 
 ---
 
