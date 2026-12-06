@@ -6,7 +6,7 @@
 * **Usuário afetado:** Usuários que lidam com mais de uma moeda no dia a dia ou em viagens (representados pela **Persona Mariana** da Etapa 01) e novos usuários explorando o aplicativo.
 * **Evidência:**
   * Comportamento observado diretamente na interface em `app.seven23.io/convertor`:
-    ![alt text](<Captura de tela 2026-12-05 163254.png>)
+    <img width="1919" height="1077" alt="Captura de tela 2026-12-05 163254" src="https://github.com/user-attachments/assets/368a566c-d2c8-4a15-90ee-170d71b2ed07" />
   * Código-fonte em [`src/app/components/Convertor.js`](https://github.com/sebastienbarbier/seven23/blob/main/src/app/components/Convertor.js) (linhas 136–159), onde a tabela só renderiza itens se houver taxas prévias em `state.changes`, sem nenhum estado vazio (*empty state*) ou opção de cotação manual direta.
 * **Solução proposta:** Melhorar a tela do **Convertor** adicionando mensagens claras de orientação (*empty states*), atalho para a tela de câmbios (`/changes`) e um modo simples de **conversão rápida com cotação manual** na própria tela (selecionando moeda de destino e taxa do dia), além de exibir a taxa aplicada no cálculo.
 * **Benefício esperado:** Tornar o conversor intuitivo e útil imediatamente, mesmo para quem ainda não cadastrou histórico na aba *Changes*, eliminando a sensação de tela quebrada ou incompleta.
