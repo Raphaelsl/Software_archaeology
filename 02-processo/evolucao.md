@@ -21,7 +21,8 @@
   ![Motivação da migração na Issue #161]!(<Captura de tela 2026-12-02 165047.png>)
 
 * **Evidência 2 — Execução no Código (PR #207 / Commit `5d8652e5`):** Concluída em 30/10/2025 e lançada na versão `2.1.0`, removendo `"jose-jwe-jws": "0.1.6"`, atualizando `"jose": "^6.1.0"` no `package.json` e refatorando `src/app/encryption.js`, `src/app/encryption.test.js` e `docs/encryption.md`:
-  ![Execução da migração no PR #207](./img/pr-207-execucao.png)!(<Captura de tela 2026-12-02 165130.png>)
+  ![Execução da migração no PR #207]<img width="1907" height="958" alt="Captura de tela 2026-12-02 165130" src="https://github.com/user-attachments/assets/96d8e4e9-7409-4311-b905-6573ab5c3a4e" />
+
 
 ---
 
