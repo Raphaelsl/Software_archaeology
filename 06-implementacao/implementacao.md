@@ -34,14 +34,11 @@ Suíte `convertor.test.js` aprovada com **100% de cobertura de linhas e funçõe
 
 ### Interface da Evolução Implementada
 Tela `/convertor` exibindo as mensagens de orientação e o simulador rápido em funcionamento:
-
-
-https://github.com/user-attachments/assets/c7e089be-c08a-4a0b-a8fa-a01293443660
-
-
+<video controls src="Gravação de Tela 2026-12-05 171531.mp4" title="Title"></video>
 
 ---
 
 ## 6.4. Revisão Realizada pela Dupla (Code Review)
 
 A revisão de código foi realizada pela integrante **Ana Beatriz da Silva** diretamente no [Pull Request #1](https://github.com/Raphaelsl/seven23/pull/1), verificando a clareza dos avisos na interface, o isolamento da mudança e a cobertura dos testes unitários.
+
